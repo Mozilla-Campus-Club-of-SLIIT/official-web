@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
+import { ChevronRight } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import {
   Pagination,
@@ -245,6 +246,26 @@ export default function Blog() {
             </span>
           </a>
         </div>
+
+        <section
+          aria-labelledby="medium-heading"
+          className="mt-12 rounded-lg border border-orange-200 bg-orange-50 px-6 py-10 text-center sm:px-10 sm:py-12"
+        >
+          <h2 id="medium-heading" className="text-2xl font-bold text-gray-900 sm:text-3xl">
+            Follow us on Medium
+          </h2>
+          <p className="mx-auto mt-3 max-w-2xl text-gray-600">
+            Explore more tech insights, stories, and articles from the Mozilla Campus Club of SLIIT.
+          </p>
+          <a
+            href="https://medium.com/@sliitmozilla"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center justify-center rounded-md bg-orange-600 px-6 py-3 font-medium text-white transition-colors hover:bg-orange-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-600 focus-visible:ring-offset-2"
+          >
+            Follow on Medium <ChevronRight aria-hidden="true" className="ml-2 h-5 w-5" />
+          </a>
+        </section>
       </div>
     </div>
   )
